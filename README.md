@@ -58,7 +58,18 @@ Key Business Questions
 4. Does delivery status relate to customer review scores?
 5. How does revenue change over time?
 6. Which product categories contribute the most revenue?
+   
+Key Business Insights
 
+1. Category and Geographic Revenue Concentration: São Paulo (SP) is a major revenue-generating state, while categories such as health_beauty, bed_bath_table, and watches_gifts show strong sales contributions.
+
+2. Customer Segmentation and Re-engagement Opportunities: The RFM analysis identifies valuable groups such as Big Spenders, Loyal, and Champions, alongside substantial At Risk and Lost segments. Targeted win-back campaigns, personalised offers, and loyalty programmes could help improve customer engagement.
+
+3. Delivery Performance and Customer Satisfaction: Approximately 93.18% of orders were delivered on time, compared with 6.82% delivered late. The average review score of 4.17 suggests generally positive customer feedback. Improving delayed deliveries could further support customer satisfaction.
+
+4. Revenue Growth Opportunities: Product bundling, cross-selling complementary categories, and post-purchase engagement are potential strategies to increase purchase frequency and average order value.
+
+   
 Project Files
 
 - "E-Commerce_Sales_Customer_Insights.pbix" – Editable Power BI report.
