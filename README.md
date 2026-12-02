@@ -1,5 +1,7 @@
 E-Commerce Sales & Customer Insights Dashboard
 
+Project Category: Data Analytics / Business Intelligence
+
 Project Overview
 
 An interactive Power BI dashboard designed to analyse e-commerce sales performance, customer behaviour, product categories, and delivery performance.
@@ -67,4 +69,6 @@ Conclusion
 
 This project demonstrates the use of Power BI for e-commerce data analysis, KPI monitoring, customer segmentation, and interactive business reporting.
 
-Project Category: Data Analytics / Business Intelligence
+## Dashboard Preview
+
+![E-Commerce Dashboard](Dashboard_Preview.png)
